@@ -1,0 +1,14 @@
+
+# Prisma
+prisma==0.11.0
+python-dotenv==1.0.0
+
+# Web scraping
+requests==2.31.0
+beautifulsoup4==4.12.2
+lxml==5.1.0
+selenium==4.16.0
+webdriver-manager==4.0.1
+
+# Data processing
+pandas==2.1.4

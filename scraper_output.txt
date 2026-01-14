@@ -1,0 +1,532 @@
+INFO:__main__:Chrome WebDriver initialized successfully
+INFO:__main__:Loading: https://www.drinktrade.com/collections/all?type=Espresso
+INFO:__main__:Page loaded, waiting for content...
+INFO:__main__:Saved immediate HTML to debug_trade_list_immediate.html
+INFO:__main__:Scrolling to load all items...
+INFO:__main__:Finished scrolling (0 scrolls), parsing HTML...
+INFO:__main__:Saved product list HTML to debug_trade_list.html
+INFO:__main__:Extracted 24 unique product URLs
+INFO:__main__:Scraping: https://www.drinktrade.com/products/espresso-del-fuego
+/Users/mattmawson/Desktop/code/personal projects/espresso-lab/espresso-lab-ml/scripts/scrapers/drinktrade_scraper.py:192: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  return datetime.utcnow().isoformat()
+INFO:__main__:Scraping: https://www.drinktrade.com/products/beowulf-blend
+INFO:__main__:Scraping: https://www.drinktrade.com/products/essence
+INFO:__main__:Scraping: https://www.drinktrade.com/products/mind-tonic-espresso-igvaunaj
+INFO:__main__:Scraping: https://www.drinktrade.com/products/wizard-cat
+INFO:__main__:Scraping: https://www.drinktrade.com/products/karmadillo-dark-espresso-blend
+INFO:__main__:Scraping: https://www.drinktrade.com/products/hot-shot-espresso
+INFO:__main__:Scraping: https://www.drinktrade.com/products/leftist-espresso
+INFO:__main__:Scraping: https://www.drinktrade.com/products/east-coast
+INFO:__main__:Scraping: https://www.drinktrade.com/products/organic-heartstrings
+INFO:__main__:Scraping: https://www.drinktrade.com/products/caffe-del-sol
+INFO:__main__:Scraping: https://www.drinktrade.com/products/blue-orchid-blend
+INFO:__main__:Scraping: https://www.drinktrade.com/products/klatch-house-espresso
+INFO:__main__:Scraping: https://www.drinktrade.com/products/dipsea-espresso
+INFO:__main__:Scraping: https://www.drinktrade.com/products/hi-fi-espresso
+INFO:__main__:Scraping: https://www.drinktrade.com/products/old-crow-cuppa-joe
+INFO:__main__:Scraping: https://www.drinktrade.com/products/hellacious-espresso
+INFO:__main__:Scraping: https://www.drinktrade.com/products/dharma-espresso-blend
+INFO:__main__:Scraping: https://www.drinktrade.com/products/the-waverly
+INFO:__main__:Scraping: https://www.drinktrade.com/products/organic-crown-point
+INFO:__main__:Scraping: https://www.drinktrade.com/products/blendo-stupendo
+INFO:__main__:Scraping: https://www.drinktrade.com/products/monkey-bite-espresso
+INFO:__main__:Scraping: https://www.drinktrade.com/products/black-apple-espresso
+INFO:__main__:Scraping: https://www.drinktrade.com/products/flying-monkey
+INFO:__main__:WebDriver closed
+Starting DrinkTrade scraper test...
+Initializing scraper...
+
+=== Testing Bean List Scraping ===
+✓ Found 24 espresso products
+
+First 5 URLs:
+1. https://www.drinktrade.com/products/espresso-del-fuego
+2. https://www.drinktrade.com/products/beowulf-blend
+3. https://www.drinktrade.com/products/essence
+4. https://www.drinktrade.com/products/mind-tonic-espresso-igvaunaj
+5. https://www.drinktrade.com/products/wizard-cat
+
+=== Testing Product Detail Scraping ===
+Testing first product: https://www.drinktrade.com/products/espresso-del-fuego
+
+✓ Successfully scraped product:
+{
+  "imageUrl": "//www.drinktrade.com/cdn/shop/files/TRD00143_NOV_Thundercloud_Main_100x100.png?v=1755269339",
+  "roaster": "Novo",
+  "name": "Thundercloud",
+  "roastLevel": "Medium",
+  "flavorNotes": [
+    "Nut",
+    "Brown Sugar",
+    "Milk Chocolate"
+  ],
+  "origin": "Colombia, Costa Rica",
+  "processingMethod": "Washed",
+  "scrapedAt": "2026-01-14T06:11:04.052443",
+  "createdAt": "2026-01-14T06:11:04.052617",
+  "updatedAt": "2026-01-14T06:11:04.052619",
+  "price": 21.99
+}
+Testing first product: https://www.drinktrade.com/products/beowulf-blend
+
+✓ Successfully scraped product:
+{
+  "imageUrl": "//www.drinktrade.com/cdn/shop/files/xaz4d1af2fortkswn7ah_100x100.png?v=1704953717",
+  "roaster": "Oren's",
+  "name": "Beowulf Espresso",
+  "roastLevel": "Medium-Dark",
+  "flavorNotes": [
+    "Milk Chocolate",
+    "Roastiness",
+    "Sweet Vanilla"
+  ],
+  "origin": "Kenya, Colombia",
+  "processingMethod": "Washed",
+  "scrapedAt": "2026-01-14T06:11:08.670577",
+  "createdAt": "2026-01-14T06:11:08.670584",
+  "updatedAt": "2026-01-14T06:11:08.670585",
+  "price": 21.99
+}
+Testing first product: https://www.drinktrade.com/products/essence
+
+✓ Successfully scraped product:
+{
+  "imageUrl": "//www.drinktrade.com/cdn/shop/files/TRD00127_ALM_Essence_V2_e516d043-69e6-4a67-b308-cd4d760f77cc_100x100.png?v=1720725902",
+  "roaster": "Alma",
+  "name": "Essence",
+  "roastLevel": "Medium",
+  "flavorNotes": [
+    "Milk Chocolate",
+    "Roastiness",
+    "Nut"
+  ],
+  "origin": "Honduras",
+  "processingMethod": "Copan",
+  "scrapedAt": "2026-01-14T06:11:13.039375",
+  "createdAt": "2026-01-14T06:11:13.039380",
+  "updatedAt": "2026-01-14T06:11:13.039382",
+  "price": 21.99
+}
+Testing first product: https://www.drinktrade.com/products/mind-tonic-espresso-igvaunaj
+
+✓ Successfully scraped product:
+{
+  "imageUrl": "//www.drinktrade.com/cdn/shop/files/w73vhyjhu1y3odxqvnjt_100x100.png?v=1704953717",
+  "roaster": "Anodyne",
+  "name": "Mind Tonic Espresso",
+  "roastLevel": "Medium",
+  "flavorNotes": [
+    "Sweet Vanilla",
+    "Berry Fruit",
+    "Ripe Fruit"
+  ],
+  "origin": "Colombia, Brazil, Guatemala",
+  "processingMethod": "Santander, Cerrrado, San Pedro La Laguna",
+  "scrapedAt": "2026-01-14T06:11:17.636940",
+  "createdAt": "2026-01-14T06:11:17.636944",
+  "updatedAt": "2026-01-14T06:11:17.636946",
+  "price": 21.99
+}
+Testing first product: https://www.drinktrade.com/products/wizard-cat
+
+✓ Successfully scraped product:
+{
+  "imageUrl": "//www.drinktrade.com/cdn/shop/files/TRD00141_CER_Wizard_Cat_V2_100x100.png?v=1751379950",
+  "roaster": "Cerberus",
+  "name": "Wizard Cat",
+  "roastLevel": "Light-Medium",
+  "flavorNotes": [
+    "Milk Chocolate",
+    "Citrus",
+    "Nut"
+  ],
+  "origin": "Brazil, Papua New Guinea, Ethiopia",
+  "processingMethod": "Natural/Dry Processed , Washed",
+  "scrapedAt": "2026-01-14T06:11:21.927050",
+  "createdAt": "2026-01-14T06:11:21.927054",
+  "updatedAt": "2026-01-14T06:11:21.927056",
+  "price": 21.99
+}
+Testing first product: https://www.drinktrade.com/products/karmadillo-dark-espresso-blend
+
+✓ Successfully scraped product:
+{
+  "imageUrl": "//www.drinktrade.com/cdn/shop/files/CuveeKarmadilloUpdated_100x100.png?v=1720729056",
+  "roaster": "Cuv\u00e9e Coffee",
+  "name": "Karmadillo Espresso Blend",
+  "roastLevel": "Medium",
+  "flavorNotes": [
+    "Nut",
+    "Milk Chocolate",
+    "Sweet Vanilla"
+  ],
+  "origin": "Indonesia, Ethiopia, Colombia, Brazil, Guatemala",
+  "processingMethod": "Natural/Dry Processed , Pulped Natural , Wet-hulled , Pulped Natural/Honey , Washed",
+  "scrapedAt": "2026-01-14T06:11:26.562813",
+  "createdAt": "2026-01-14T06:11:26.562818",
+  "updatedAt": "2026-01-14T06:11:26.562819",
+  "price": 21.99
+}
+Testing first product: https://www.drinktrade.com/products/hot-shot-espresso
+
+✓ Successfully scraped product:
+{
+  "imageUrl": "//www.drinktrade.com/cdn/shop/files/DCDSHotShotUpdated_100x100.png?v=1720731069",
+  "roaster": "Drink Coffee Do Stuff",
+  "name": "Hot Shot",
+  "roastLevel": "Medium",
+  "flavorNotes": [
+    "Milk Chocolate",
+    "Nut",
+    "Ripe Fruit"
+  ],
+  "origin": "Guatemala, Honduras",
+  "processingMethod": "Pulped Natural/Honey , Washed",
+  "scrapedAt": "2026-01-14T06:11:31.597307",
+  "createdAt": "2026-01-14T06:11:31.597312",
+  "updatedAt": "2026-01-14T06:11:31.597313",
+  "price": 21.99
+}
+Testing first product: https://www.drinktrade.com/products/leftist-espresso
+
+✓ Successfully scraped product:
+{
+  "imageUrl": "//www.drinktrade.com/cdn/shop/files/TRD00136_GIM_Leftist_2lbs_Main_100x100.png?v=1738621910",
+  "roaster": "Gimme!",
+  "name": "Leftist Espresso",
+  "roastLevel": "Medium",
+  "flavorNotes": [
+    "Milk Chocolate",
+    "Ripe Fruit",
+    "Nut"
+  ],
+  "origin": "Guatemala, Peru",
+  "processingMethod": "Washed",
+  "scrapedAt": "2026-01-14T06:11:36.233087",
+  "createdAt": "2026-01-14T06:11:36.233092",
+  "updatedAt": "2026-01-14T06:11:36.233093",
+  "price": 21.99
+}
+Testing first product: https://www.drinktrade.com/products/east-coast
+
+✓ Successfully scraped product:
+{
+  "imageUrl": "//www.drinktrade.com/cdn/shop/files/TRD00135_PAN_East_Coast_Blend_Main_100x100.png?v=1733873529",
+  "roaster": "Panther",
+  "name": "East Coast",
+  "roastLevel": "Light-Medium",
+  "flavorNotes": [
+    "Milk Chocolate",
+    "Nut",
+    "Ripe Fruit"
+  ],
+  "origin": "Brazil, Nicaragua",
+  "processingMethod": "Washed , Natural/Dry Processed",
+  "scrapedAt": "2026-01-14T06:11:41.228915",
+  "createdAt": "2026-01-14T06:11:41.228920",
+  "updatedAt": "2026-01-14T06:11:41.228921",
+  "price": 21.99
+}
+Testing first product: https://www.drinktrade.com/products/organic-heartstrings
+
+✓ Successfully scraped product:
+{
+  "imageUrl": "//www.drinktrade.com/cdn/shop/files/TRD00143_WON_Heartstrings_Main_100x100.png?v=1756496409",
+  "roaster": "Wonderstate",
+  "name": "Heartstrings",
+  "roastLevel": "Medium",
+  "flavorNotes": [
+    "Ripe Fruit",
+    "Sweet Vanilla",
+    "Citrus"
+  ],
+  "origin": "Ethiopia",
+  "processingMethod": "Natural/Dry Processed , Washed",
+  "scrapedAt": "2026-01-14T06:11:46.657028",
+  "createdAt": "2026-01-14T06:11:46.657033",
+  "updatedAt": "2026-01-14T06:11:46.657034",
+  "price": 21.99
+}
+Testing first product: https://www.drinktrade.com/products/caffe-del-sol
+
+✓ Successfully scraped product:
+{
+  "imageUrl": "//www.drinktrade.com/cdn/shop/files/CaffeVitaCaffeDelSolUpdated_100x100.png?v=1720728130",
+  "roaster": "Caffe Vita",
+  "name": "Caffe Del Sol",
+  "roastLevel": "Medium",
+  "flavorNotes": [
+    "Milk Chocolate",
+    "Nut",
+    "Sweet Vanilla"
+  ],
+  "origin": "Brazil, Guatemala, Ethiopia",
+  "processingMethod": "Natural/Dry Processed , Washed",
+  "scrapedAt": "2026-01-14T06:11:51.083233",
+  "createdAt": "2026-01-14T06:11:51.083239",
+  "updatedAt": "2026-01-14T06:11:51.083240",
+  "price": 21.99
+}
+Testing first product: https://www.drinktrade.com/products/blue-orchid-blend
+
+✓ Successfully scraped product:
+{
+  "imageUrl": "//www.drinktrade.com/cdn/shop/files/TRD00133_HUC_Blue_Orchid_V2_100x100.png?v=1729110273",
+  "roaster": "Huckleberry",
+  "name": "Blue Orchid Blend",
+  "roastLevel": "Light-Medium",
+  "flavorNotes": [
+    "Berry Fruit",
+    "Nut",
+    "Milk Chocolate"
+  ],
+  "origin": "Nicaragua, Peru",
+  "processingMethod": "Esteli, Colosay",
+  "scrapedAt": "2026-01-14T06:11:55.806977",
+  "createdAt": "2026-01-14T06:11:55.806983",
+  "updatedAt": "2026-01-14T06:11:55.806984",
+  "price": 21.99
+}
+Testing first product: https://www.drinktrade.com/products/klatch-house-espresso
+
+✓ Successfully scraped product:
+{
+  "imageUrl": "//www.drinktrade.com/cdn/shop/files/fgvsvncym0nnj3chzz0k_100x100.png?v=1704953744",
+  "roaster": "Klatch",
+  "name": "House Espresso",
+  "roastLevel": "Medium",
+  "flavorNotes": [
+    "Milk Chocolate",
+    "Citrus",
+    "Nut"
+  ],
+  "origin": "Various",
+  "processingMethod": "Pulped Natural/Honey , Washed , Pulped Natural",
+  "scrapedAt": "2026-01-14T06:12:00.493988",
+  "createdAt": "2026-01-14T06:12:00.493993",
+  "updatedAt": "2026-01-14T06:12:00.493994",
+  "price": 21.99
+}
+Testing first product: https://www.drinktrade.com/products/dipsea-espresso
+
+✓ Successfully scraped product:
+{
+  "imageUrl": "//www.drinktrade.com/cdn/shop/files/TRD00126_EQU_Dipsea_Espresso_Main_100x100.png?v=1712091779",
+  "roaster": "Equator",
+  "name": "Dipsea Espresso",
+  "roastLevel": "Medium",
+  "flavorNotes": [
+    "Milk Chocolate",
+    "Nut",
+    "Sweet Vanilla"
+  ],
+  "origin": "Colombia, Brazil",
+  "processingMethod": "Natural/Dry Processed , Washed",
+  "scrapedAt": "2026-01-14T06:12:06.235481",
+  "createdAt": "2026-01-14T06:12:06.235489",
+  "updatedAt": "2026-01-14T06:12:06.235490",
+  "price": 21.99
+}
+Testing first product: https://www.drinktrade.com/products/hi-fi-espresso
+
+✓ Successfully scraped product:
+{
+  "imageUrl": "//www.drinktrade.com/cdn/shop/files/s5czuwci1baczkgvgfog_100x100.png?v=1704953856",
+  "roaster": "Roasted Record",
+  "name": "Hi-Fi Espresso",
+  "roastLevel": "Medium-Dark",
+  "flavorNotes": [
+    "Milk Chocolate",
+    "Nut",
+    "Sweet Vanilla"
+  ],
+  "origin": "Brazil",
+  "processingMethod": "Cerrado",
+  "scrapedAt": "2026-01-14T06:12:10.741712",
+  "createdAt": "2026-01-14T06:12:10.741717",
+  "updatedAt": "2026-01-14T06:12:10.741718",
+  "price": 21.99
+}
+Testing first product: https://www.drinktrade.com/products/old-crow-cuppa-joe
+
+✓ Successfully scraped product:
+{
+  "imageUrl": "//www.drinktrade.com/cdn/shop/files/TRD00131_RRC_Old_Crow_Cuppa_Joe_Main_100x100.png?v=1722963198",
+  "roaster": "Red Rooster",
+  "name": "Old Crow Cuppa Joe",
+  "roastLevel": "Light-Medium",
+  "flavorNotes": [
+    "Berry Fruit",
+    "Ripe Fruit",
+    "Milk Chocolate"
+  ],
+  "origin": "Nicaragua, Honduras, Peru",
+  "processingMethod": "Natural/Dry Processed , Washed",
+  "scrapedAt": "2026-01-14T06:12:15.244151",
+  "createdAt": "2026-01-14T06:12:15.244159",
+  "updatedAt": "2026-01-14T06:12:15.244161",
+  "price": 21.99
+}
+Testing first product: https://www.drinktrade.com/products/hellacious-espresso
+
+✓ Successfully scraped product:
+{
+  "imageUrl": "//www.drinktrade.com/cdn/shop/files/TRD00126_SEE_Hellacious_Espresso_V2_100x100.png?v=1710774541",
+  "roaster": "Sightseer",
+  "name": "Hellacious Espresso",
+  "roastLevel": "Medium",
+  "flavorNotes": [
+    "Milk Chocolate",
+    "Nut",
+    "Citrus"
+  ],
+  "origin": "Mexico, Guatemala",
+  "processingMethod": "Oaxaca & Huehuetenango",
+  "scrapedAt": "2026-01-14T06:12:20.029806",
+  "createdAt": "2026-01-14T06:12:20.029812",
+  "updatedAt": "2026-01-14T06:12:20.029813",
+  "price": 21.99
+}
+Testing first product: https://www.drinktrade.com/products/dharma-espresso-blend
+
+✓ Successfully scraped product:
+{
+  "imageUrl": "//www.drinktrade.com/cdn/shop/files/si1yu4n7ew5hl8kultbf_100x100.png?v=1704953774",
+  "roaster": "Temple",
+  "name": "Dharma Espresso",
+  "roastLevel": "Medium",
+  "flavorNotes": [
+    "Ripe Fruit",
+    "Milk Chocolate",
+    "Nut"
+  ],
+  "origin": "Colombia, Ethiopia, Brazil",
+  "processingMethod": "Minas Gerais, Brazil; Sidamo, Ethiopia; Huila, Colombia",
+  "scrapedAt": "2026-01-14T06:12:24.787895",
+  "createdAt": "2026-01-14T06:12:24.787901",
+  "updatedAt": "2026-01-14T06:12:24.787902",
+  "price": 21.99
+}
+Testing first product: https://www.drinktrade.com/products/the-waverly
+
+✓ Successfully scraped product:
+{
+  "imageUrl": "//www.drinktrade.com/cdn/shop/files/TRD00131_JOE_The_Waverly_Main_100x100.png?v=1723655899",
+  "roaster": "Joe",
+  "name": "The Waverly",
+  "roastLevel": "Medium",
+  "flavorNotes": [
+    "Milk Chocolate",
+    "Nut",
+    "Roastiness"
+  ],
+  "origin": "Brazil, Peru",
+  "processingMethod": "Minas Gerais & Huila",
+  "scrapedAt": "2026-01-14T06:12:29.322791",
+  "createdAt": "2026-01-14T06:12:29.322796",
+  "updatedAt": "2026-01-14T06:12:29.322798",
+  "price": 21.99
+}
+Testing first product: https://www.drinktrade.com/products/organic-crown-point
+
+✓ Successfully scraped product:
+{
+  "imageUrl": "//www.drinktrade.com/cdn/shop/files/CrownPoint_4818ed4e-eabe-4ddd-bc73-b0a4bb6798e5_100x100.png?v=1758210984",
+  "roaster": "Sightglass",
+  "name": "Crown Point",
+  "roastLevel": "Medium",
+  "flavorNotes": [
+    "Milk Chocolate",
+    "Nut",
+    "Citrus"
+  ],
+  "origin": "Honduras, Colombia, Kenya",
+  "processingMethod": "Washed",
+  "scrapedAt": "2026-01-14T06:12:34.046781",
+  "createdAt": "2026-01-14T06:12:34.046788",
+  "updatedAt": "2026-01-14T06:12:34.046789",
+  "price": 21.99
+}
+Testing first product: https://www.drinktrade.com/products/blendo-stupendo
+
+✓ Successfully scraped product:
+{
+  "imageUrl": "//www.drinktrade.com/cdn/shop/files/rtxhys9buo2jtyqbgwlb_100x100.png?v=1704953777",
+  "roaster": "Sterling Coffee Roasters",
+  "name": "Blendo Stupendo",
+  "roastLevel": "Medium",
+  "flavorNotes": [
+    "Milk Chocolate",
+    "Sweet Vanilla",
+    "Nut"
+  ],
+  "origin": "Brazil, Guatemala",
+  "processingMethod": "Pulped Natural/Honey , Washed , Pulped Natural",
+  "scrapedAt": "2026-01-14T06:12:39.363160",
+  "createdAt": "2026-01-14T06:12:39.363164",
+  "updatedAt": "2026-01-14T06:12:39.363166",
+  "price": 21.99
+}
+Testing first product: https://www.drinktrade.com/products/monkey-bite-espresso
+
+✓ Successfully scraped product:
+{
+  "imageUrl": "//www.drinktrade.com/cdn/shop/files/hj7nuaccl6329qmjijmx_100x100.png?v=1704953745",
+  "roaster": "Bird Rock",
+  "name": "Monkey Bite",
+  "roastLevel": "Medium",
+  "flavorNotes": [
+    "Milk Chocolate",
+    "Nut",
+    "Sweet Vanilla"
+  ],
+  "origin": "Guatemala, Brazil, Ethiopia",
+  "processingMethod": "Washed , Natural/Dry Processed",
+  "scrapedAt": "2026-01-14T06:12:43.828901",
+  "createdAt": "2026-01-14T06:12:43.828905",
+  "updatedAt": "2026-01-14T06:12:43.828906",
+  "price": 21.99
+}
+Testing first product: https://www.drinktrade.com/products/black-apple-espresso
+
+✓ Successfully scraped product:
+{
+  "imageUrl": "//www.drinktrade.com/cdn/shop/files/TRD00144_AIR_Herbs_and_Spice_Main_100x100.png?v=1758135634",
+  "roaster": "Airship",
+  "name": "Black Apple Espresso",
+  "roastLevel": "Medium",
+  "flavorNotes": [
+    "Milk Chocolate",
+    "Ripe Fruit",
+    "Earthiness"
+  ],
+  "origin": "Guatemala, Ethiopia",
+  "processingMethod": "Huehuetenango, Yirgacheffe",
+  "scrapedAt": "2026-01-14T06:12:48.239558",
+  "createdAt": "2026-01-14T06:12:48.239568",
+  "updatedAt": "2026-01-14T06:12:48.239569",
+  "price": 21.99
+}
+Testing first product: https://www.drinktrade.com/products/flying-monkey
+
+✓ Successfully scraped product:
+{
+  "imageUrl": "//www.drinktrade.com/cdn/shop/files/wxqqzdtt57hixsfzwphy_100x100.png?v=1704953804",
+  "roaster": "PT's",
+  "name": "Flying Monkey Espresso",
+  "roastLevel": "Medium",
+  "flavorNotes": [
+    "Milk Chocolate",
+    "Nut",
+    "Sweet Vanilla"
+  ],
+  "origin": "Brazil, Colombia, Papua New Guinea",
+  "processingMethod": "Pulped Natural/Honey , Natural/Dry Processed , Washed , Pulped Natural",
+  "scrapedAt": "2026-01-14T06:12:52.630291",
+  "createdAt": "2026-01-14T06:12:52.630296",
+  "updatedAt": "2026-01-14T06:12:52.630298",
+  "price": 21.99
+}
+
+Closing browser...
+Test complete!
