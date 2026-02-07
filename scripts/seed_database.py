@@ -29,6 +29,9 @@ async def seed_beans():
         inserted_count = 0
         for bean_data in beans:
             try:
+                # Remove fields with @default or @updatedAt - let Prisma handle them
+                create_data = {k: v for k, v in bean_data.items() if k not in ['scrapedAt', 'createdAt', 'updatedAt']}
+                
                 # Check if bean already exists (by name and roaster)
                 existing = await db.bean.find_first(
                     where={
@@ -42,11 +45,11 @@ async def seed_beans():
                     # Optionally update existing bean
                     await db.bean.update(
                         where={'id': existing.id},
-                        data=bean_data
+                        data=create_data
                     )
                 else:
                     # Create new bean
-                    await db.bean.create(data=bean_data)
+                    await db.bean.create(data=create_data)
                     inserted_count += 1
                     logger.info(f"Inserted: {bean_data['name']}")
                 

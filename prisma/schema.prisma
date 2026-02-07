@@ -1,9 +1,7 @@
-// prisma/schema.prisma
-
 generator client {
   provider             = "prisma-client-py"
   interface            = "asyncio"
-  recursive_type_depth = 5
+  recursive_type_depth = "5"
 }
 
 datasource db {
@@ -15,63 +13,56 @@ model Bean {
   id               String        @id @default(cuid())
   name             String
   roaster          String?
-  origin           String?
+  origin           String[]
   region           String?
   altitude         Int?
   variety          String?
-  processingMethod String?       @map("processing_method")
-  roastLevel       String?       @map("roast_level")
-  flavorNotes      String[]      @map("flavor_notes")
+  processingMethod String?
+  roastLevel       String?
+  flavorNotes      String[]
   price            Float?
   url              String?
-  imageUrl         String?       @map("image_url")
-  scrapedAt        DateTime      @default(now()) @map("scraped_at")
-  createdAt        DateTime      @default(now()) @map("created_at")
-  updatedAt        DateTime      @updatedAt @map("updated_at")
-  
-  ratings          BeanRating[]
-  brewSessions     BrewSession[] @relation("BeanToBrewSession")
+  imageUrl         String?
+  scrapedAt        DateTime      @default(now())
+  createdAt        DateTime      @default(now())
+  updatedAt        DateTime      @default(now())
+  BeanRating       BeanRating[]
+  BrewSession      BrewSession[]
 
   @@index([origin])
   @@index([roaster])
-  @@map("beans")
-}
-
-model BrewSession {
-  id           String   @id @default(cuid())
-  beanId       String   @map("bean_id")
-  bean         Bean     @relation("BeanToBrewSession", fields: [beanId], references: [id], onDelete: Cascade)
-  
-  grindSize    Int      @map("grind_size")
-  doseGrams    Float    @map("dose_grams")
-  yieldGrams   Float    @map("yield_grams")
-  timeSeconds  Int      @map("time_seconds")
-  temperatureF Int      @map("temperature_f")
-  pressureBar  Float?   @map("pressure_bar")
-  
-  rating       Int
-  notes        String?
-  tasteNotes   String[] @map("taste_notes")
-  
-  createdAt    DateTime @default(now()) @map("created_at")
-  updatedAt    DateTime @updatedAt @map("updated_at")
-  
-  @@index([beanId])
-  @@index([createdAt])
-  @@map("brew_sessions")
+  @@map("Bean")
 }
 
 model BeanRating {
-  id        String   @id @default(cuid())
-  beanId    String   @map("bean_id")
-  bean      Bean     @relation(fields: [beanId], references: [id], onDelete: Cascade)
-  
+  id        String   @id
+  beanId    String
   rating    Int
   notes     String?
-  createdAt DateTime @default(now()) @map("created_at")
-  updatedAt DateTime @updatedAt @map("updated_at")
-  
+  createdAt DateTime @default(now())
+  updatedAt DateTime
+  Bean      Bean     @relation(fields: [beanId], references: [id], onDelete: Cascade)
+
   @@index([beanId])
   @@index([rating])
-  @@map("bean_ratings")
+}
+
+model BrewSession {
+  id           String   @id
+  beanId       String
+  grindSize    Int
+  doseGrams    Float
+  yieldGrams   Float
+  timeSeconds  Int
+  temperatureF Int
+  pressureBar  Float?
+  rating       Int
+  notes        String?
+  tasteNotes   String[]
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime
+  Bean         Bean     @relation(fields: [beanId], references: [id], onDelete: Cascade)
+
+  @@index([beanId])
+  @@index([createdAt])
 }
